@@ -83,11 +83,10 @@ Python 3.10+, one `abi3` wheel per platform (Linux, macOS, Windows). Data comes 
 Arrow PyCapsule interface: `columns(table)` reads the columns of anything that exports `__arrow_c_stream__` (a DuckDB relation, a
 polars DataFrame, a pyarrow Table), and an array that exports `__arrow_c_array__` (pyarrow, nanoarrow, ...) is read in place.
 
-The Rust crate is not published on crates.io; the package is PyPI only. To use the crate from Rust, depend on it from git
-(Rust 1.88+):
+The Rust crate is on [crates.io](https://crates.io/crates/arrow2xmla) too (Rust 1.88+):
 
-```toml
-arrow2xmla = { git = "https://github.com/bmsuisse/arrow2xmla", tag = "v0.4.0" }
+```
+cargo add arrow2xmla
 ```
 
 ## Quick start

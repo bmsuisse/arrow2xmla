@@ -2,6 +2,8 @@
 
 ## 0.4.0 (2026-11-25)
 
+- The Rust crate is published on crates.io (`cargo add arrow2xmla`), next to the PyPI package.
+
 - **Separate member captions.** `LevelAxis(..., captions=...)` (Rust: `LevelAxis::captions`; `from_dict`: `"captions"` in a
   level) takes a text array of the same length as the keys for the captions. The keys are then written as given, only XML-escaped
   with `]` doubled, so a caller can pass pre-escaped keys (`~empty`, `~~tilde`) and captions (`(empty)`). A null caption is
